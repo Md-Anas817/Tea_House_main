@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://kit.fontawesome.com/ee6c21d214.js" crossorigin="anonymous"></script>
+    <title>Tea House</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            clifford: '#da373d',
+          }
+        }
+      }
+    }
+  </script>
+    <style>
+        .manrope-font{
+            font-family: "Manrope", sans-serif;
+        }
+    </style>
+</head>
+<body class="manrope-font">
+    <!-- main container -->
+     <main class="max-w-screen-xl mx-auto px-16 lg:px-28 my-16 mb-28">
+        <!-- header section -->
+        <header class="flex pt-10 mb-20 items-center gap-3">
+            <!-- text content -->
+            <div>
+                <h1 class="text-5xl md:text-7xl font-bold">It's good <br>tea time at The <br>Tea House</h1><br>
+                <p class="text-xl text-[#777777] w-1/2">Tea and Botanical Solutions Supplier Give Optimum Satisfaction To Your Taste Buds.</p><br>
+                <button class="bg-gradient-to-r from-orange-500 to-red-500 p-5 rounded-xl text-white font-bold text-xl">Explore More  <i class="fa-solid fa-arrow-right -rotate-45"></i></button>
+            </div><br> 
+            <!-- image content -->
+            <div class="relative top-16">
+                <!-- image -->
+                <div>
+                    <img class="w-full" src="images/banner.png" alt="">
+                </div>
+                <!-- card -->
+                <div class="flex items-center gap-3 shadow-[0_8px_24px_rgba(149,157,165,0.2)] p-3 md:p-5 w-48 md:w-56 rounded-xl relative bottom-20 md:bottom-28 left-4 md:left-5 bg-white">
+                    <!-- icon -->
+                    <div><i class="fa-solid fa-star text-[#FFF082] text-4xl "></i></div>
+                    <!-- text -->
+                    <div>
+                        <h3 class="font-extrabold text-2xl md:text-3xl ">5.00</h3>
+                        <p class="text-xs md:text-sm font-semibold text-[#777777]">Trust Pilot Ratings</p>
+                    </div>
+                </div>
+            </div>
+         </header>
+     </main>
+</body>
+</html>
